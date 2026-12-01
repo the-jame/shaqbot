@@ -644,7 +644,10 @@ module.exports = {
     "Richard_R_Genius",
     "Richard_E_Genius",
     "old dry Kieth",
-    "pilgrims"
+    "pilgrims",
+    "Mr. Fat Cock",
+    "Mrs. Deep Puss",
+    "Dr. Vagina"
   ],
   "peopleirl": [
     "reeg",
@@ -1776,7 +1779,8 @@ module.exports = {
     "a bleak meal",
     "Thanksgiving turkey",
     "twelve bricks",
-    "twelve"
+    "twelve",
+    "culo con caca"
   ],
   "times": [
     "right now",
@@ -2620,7 +2624,8 @@ module.exports = {
     "the big fuck off warehouse",
     "the country of New York",
     "the Fuck You Restaurant",
-    "The Ass Football Center"
+    "The Ass Football Center",
+    "Sinful States of America"
   ],
   "reasons": [
     "said the earth is flat",
@@ -3041,7 +3046,10 @@ module.exports = {
     "is working on developing an even better, more enhanced, secret Chinese gf in the lab",
     "‘s secret Chinese girlfriend left them",
     "saw chunks fall from their genitals",
-    "EA made the Pussy franchise a AAA game"
+    "EA made the Pussy franchise a AAA game",
+    "fuck everything",
+    "needs a gut job",
+    "want wingy"
   ],
   "sizes": [
     "large",
