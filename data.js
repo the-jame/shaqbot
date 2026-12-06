@@ -647,7 +647,12 @@ module.exports = {
     "pilgrims",
     "Mr. Fat Cock",
     "Mrs. Deep Puss",
-    "Dr. Vagina"
+    "Dr. Vagina",
+    "the Dragon King",
+    "my friends and I",
+    "Fucker",
+    "Bastard Bitch",
+    "boring queer people"
   ],
   "peopleirl": [
     "reeg",
@@ -1780,7 +1785,11 @@ module.exports = {
     "Thanksgiving turkey",
     "twelve bricks",
     "twelve",
-    "culo con caca"
+    "culo con caca",
+    "tangerine",
+    "a tangerine the size of a tangerine",
+    "john wayne's ballsack",
+    "rat-boosting nut"
   ],
   "times": [
     "right now",
@@ -2625,7 +2634,8 @@ module.exports = {
     "the country of New York",
     "the Fuck You Restaurant",
     "The Ass Football Center",
-    "Sinful States of America"
+    "Sinful States of America",
+    "Burma"
   ],
   "reasons": [
     "said the earth is flat",
@@ -3049,7 +3059,12 @@ module.exports = {
     "EA made the Pussy franchise a AAA game",
     "fuck everything",
     "needs a gut job",
-    "want wingy"
+    "want wingy",
+    "just wants a tangerine",
+    "was bribed with a tangerine",
+    "is a fucked up M&M that smokes pot and fucks",
+    "is doing boobs research",
+    "is in Burma and is tangerineless (punishable by death)"
   ],
   "sizes": [
     "large",
@@ -3188,7 +3203,10 @@ module.exports = {
     "porked",
     "catastrophic",
     "noir",
-    "with pulp"
+    "with pulp",
+    "tangerine",
+    "crunt",
+    "chud"
   ],
   "allEmoji": [
     "🅰️",
