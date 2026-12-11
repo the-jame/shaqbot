@@ -652,7 +652,15 @@ module.exports = {
     "my friends and I",
     "Fucker",
     "Bastard Bitch",
-    "boring queer people"
+    "boring queer people",
+    "Mustafa Contractor",
+    "Muzammil Expert",
+    "catty strong DEI waman",
+    "Franz Kafka",
+    "idiots",
+    "losers",
+    "bozos",
+    "blowbocop"
   ],
   "peopleirl": [
     "reeg",
@@ -1789,7 +1797,11 @@ module.exports = {
     "tangerine",
     "a tangerine the size of a tangerine",
     "john wayne's ballsack",
-    "rat-boosting nut"
+    "rat-boosting nut",
+    "76cm of festive presence",
+    "currywurst",
+    "Dianetics",
+    "coitus intermammus"
   ],
   "times": [
     "right now",
@@ -2635,7 +2647,8 @@ module.exports = {
     "the Fuck You Restaurant",
     "The Ass Football Center",
     "Sinful States of America",
-    "Burma"
+    "Burma",
+    "the La Habra Tamale Festival"
   ],
   "reasons": [
     "said the earth is flat",
@@ -3035,7 +3048,6 @@ module.exports = {
     "is hemming and hawing",
     "gleeped when they should’ve gluped",
     "is going to kick your ass",
-    "the damned say so",
     "has been born again, rejuvenated",
     "has been killed again, remurdernated",
     "has a heart of gold",
@@ -3064,7 +3076,11 @@ module.exports = {
     "was bribed with a tangerine",
     "is a fucked up M&M that smokes pot and fucks",
     "is doing boobs research",
-    "is in Burma and is tangerineless (punishable by death)"
+    "is in Burma and is tangerineless (punishable by death)",
+    "has been condemned by the damned",
+    "wiped when they shouldn’t have",
+    "didn’t wipe, and won’t be convinced to",
+    "lost their donkey"
   ],
   "sizes": [
     "large",
@@ -3206,7 +3222,11 @@ module.exports = {
     "with pulp",
     "tangerine",
     "crunt",
-    "chud"
+    "chud",
+    "chungua",
+    "irrelevant. stop asking.",
+    "500cc",
+    "1000cc"
   ],
   "allEmoji": [
     "🅰️",
