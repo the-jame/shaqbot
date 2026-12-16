@@ -660,7 +660,8 @@ module.exports = {
     "idiots",
     "losers",
     "bozos",
-    "blowbocop"
+    "blowbocop",
+    "shaun"
   ],
   "peopleirl": [
     "reeg",
@@ -1801,7 +1802,8 @@ module.exports = {
     "76cm of festive presence",
     "currywurst",
     "Dianetics",
-    "coitus intermammus"
+    "coitus intermammus",
+    "the third thing"
   ],
   "times": [
     "right now",
@@ -3226,7 +3228,8 @@ module.exports = {
     "chungua",
     "irrelevant. stop asking.",
     "500cc",
-    "1000cc"
+    "1000cc",
+    "unknowable"
   ],
   "allEmoji": [
     "🅰️",
