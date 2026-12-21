@@ -661,7 +661,9 @@ module.exports = {
     "losers",
     "bozos",
     "blowbocop",
-    "shaun"
+    "shaun",
+    "the goyim",
+    "Doug"
   ],
   "peopleirl": [
     "reeg",
@@ -1803,7 +1805,8 @@ module.exports = {
     "currywurst",
     "Dianetics",
     "coitus intermammus",
-    "the third thing"
+    "the third thing",
+    "thick piss"
   ],
   "times": [
     "right now",
@@ -3082,7 +3085,11 @@ module.exports = {
     "has been condemned by the damned",
     "wiped when they shouldn’t have",
     "didn’t wipe, and won’t be convinced to",
-    "lost their donkey"
+    "lost their donkey",
+    "got sold into white slavery",
+    "ooouuuuhhh shiiiiii",
+    "was fed into the grandma machine",
+    "smoked that shit that reminds them of the roses of Imloth Melui when when they were a lass"
   ],
   "sizes": [
     "large",
