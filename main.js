@@ -948,7 +948,10 @@ client.on("messageCreate", async (message) => {
 
       let randSize = pick(sizes);
       let fullName = restOfArgs ? `${targetName} ${restOfArgs}` : targetName;
-      let possessive = (targetName === "Your" || targetName === "My") ? "'s" : (fullName.endsWith('s') ? "'" : "'s");
+      // "Your"/"My" are already possessive; only add 's when a noun follows them.
+      let possessive = ((targetName === "Your" || targetName === "My") && !restOfArgs)
+        ? ""
+        : (fullName.endsWith('s') ? "'" : "'s");
       message.reply(`${fullName}${possessive} ${ballCommand ? "ball " : ""}size is ${randSize}.`);
       break;
 

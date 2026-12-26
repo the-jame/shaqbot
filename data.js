@@ -1806,7 +1806,8 @@ module.exports = {
     "Dianetics",
     "coitus intermammus",
     "the third thing",
-    "thick piss"
+    "thick piss",
+    "the Grinch's cloaca"
   ],
   "times": [
     "right now",
