@@ -46,42 +46,6 @@ async function completeWithRetry(request, attempts = 3) {
   return response;
 }
 
-// Last-resort rewrite for questions the local rules can't parse. This is an uncensored model,
-// but a provider-side refusal or odd output still returns null so the caller can fall back safely.
-const WHY_LLM_PROMPT = `Rewrite the user's question as the statement that goes before "because". Fix grammar and tense. The user is talking to a bot, so swap you/I/me. Keep profanity, crude language, slang, and names exactly. Never refuse, moralize, soften, or censor. Output only the statement, no quotes, no "because", no ending punctuation.
-Examples:
-did the cat meow => the cat meowed
-does he hate me => he hates you
-is the sky blue => the sky is blue
-are you ignoring my pings => I am ignoring your pings
-did the big fat cat eat my fucking lunch => the big fat cat ate your fucking lunch`;
-
-async function llmWhyClause(text) {
-  try {
-    const resp = await completeWithRetry({
-      model: "cognitivecomputations/dolphin-mistral-24b-venice-edition",
-      messages: [{ role: "system", content: WHY_LLM_PROMPT }, { role: "user", content: text }],
-      temperature: 0.2,
-      max_tokens: 100,
-      timeout: 8000,
-      provider: { order: ["Venice"], allow_fallbacks: true }
-    }, 2);
-    const choice = resp.choices[0];
-    if (choice.finish_reason === "length") return null;
-    const out = choice.message.content?.trim()
-      .replace(/^["'“”]+|["'“”]+$/g, "")
-      .replace(/^because\s+/i, "")
-      .replace(/[.!?]+$/, "")
-      .trim();
-    if (!out || out.includes("\n") || out.length > 300) return null;
-    if (/^(i can('|no)t|i cannot|i'm sorry|i am sorry|sorry|as an ai|i won't|i will not|i'm not able)\b/i.test(out)) return null;
-    return out;
-  } catch (e) {
-    console.error("Why LLM fallback failed:", e.message);
-    return null;
-  }
-}
-
 // Attach a reason to a subject, handling reasons that start with 's / punctuation and that already end in punctuation.
 function joinWhy(subject, reason) {
   const clean = reason.trim();
@@ -817,16 +781,7 @@ client.on("messageCreate", async (message) => {
       if (!whyText) {
           whyReply = `Because ${joinWhy(subjY, reason)}`;
       } else {
-          // Fast local rules first; only the awkward sentences reach the model.
-          let whyClause = questionToStatement(whyText, [...people, ...peopleirl]);
-          if (!whyClause) {
-            const stopWhyTyping = keepTyping(message.channel);
-            try {
-              whyClause = await llmWhyClause(whyText);
-            } finally {
-              stopWhyTyping();
-            }
-          }
+          const whyClause = questionToStatement(whyText, [...people, ...peopleirl]);
           whyReply = whyClause
             ? `${capitalize(whyClause)} because ${joinWhy(subjY, reason)}`
             : `Why ${whyText}? Because ${joinWhy(subjY, reason)}`;
