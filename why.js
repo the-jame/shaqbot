@@ -168,10 +168,12 @@ function subjectLength(rest, names) {
 
 function questionToStatement(text, names = []) {
   const tokens = String(text || "").replace(/\?+\s*$/, "").trim().split(/\s+/).filter(Boolean);
-  if (tokens.length < 2) return null;
+  if (tokens.length === 0) return null;
 
+  // Not a question: use the phrase as-is (pronoun-swapped) instead of sending it to the model.
   const aux = classifyAux(split(tokens[0]).core);
   if (!aux) return tokens.map((t, i) => swapToken(t, i === 0)).join(" ");
+  if (tokens.length < 2) return null;
 
   const rest = tokens.slice(1);
   const length = subjectLength(rest, names);
